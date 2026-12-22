@@ -1,8 +1,8 @@
 # Template for Casks/wallglobe.rb in https://github.com/spielkind/homebrew-tap.
 # The release workflow fills in version and sha256 and pushes it there.
 cask "wallglobe" do
-  version "0.7.0"
-  sha256 "f3387b3c06607597fec9d8e9d27c55877a68850b6c9236dc4cfa1a456c40ee8b"
+  version "0.7.1"
+  sha256 "d05a0cb5ec07843cc523a948edc6bd28fe38c48452562633ba4342d9d5daa801"
 
   url "https://github.com/spielkind/wallglobe/releases/download/v#{version}/Wallglobe-#{version}.zip"
   name "Wallglobe"
